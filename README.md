@@ -15,11 +15,17 @@ I'm an economist and data scientist working at the intersection of **finance, qu
 
 [Research code & methodology](https://github.com/uveictor/ModeloRiesgoUNED) · [Research report (PDF)](https://github.com/uveictor/ModeloRiesgoUNED/blob/main/Riesgo_Climatico_Modelos_Credito_VGB.pdf)
 
+**[Household demand & housing in Spain](https://github.com/uveictor/uned-microeconomia)** — A critical review and replication of a Rotterdam demand model for Spain (1980–2015), re-estimated with other data and models. A companion paper studies how imputed rent affects the measured expenditure elasticity of housing, using Household Budget Survey microdata.
+
+[Code & methodology](https://github.com/uveictor/uned-microeconomia) · [Main paper (PDF, in Spanish)](https://github.com/uveictor/uned-microeconomia/blob/main/documentos/El_modelo_de_Rotterdam_en_Espana.pdf) · [Companion paper (PDF, in Spanish)](https://github.com/uveictor/uned-microeconomia/blob/main/documentos/El_alquiler_que_nadie_paga.pdf)
+
 ### Open data & data engineering
 
-**`datos_publicos`** — Python toolkit for discovering, retrieving, combining and auditing official public statistics from INE, Eurostat, Banco de España, the Ministry of Housing and SEPE. Includes geospatial tools, a web interface and MCP integration.
+**[datos_publicos](https://github.com/uveictor/datos-publicos)** — Python toolkit for discovering, retrieving, combining and auditing official public statistics from INE, Eurostat, Banco de España, the ECB, the World Bank, the Ministry of Housing, SEPE and Social Security. Includes geospatial tools, a web interface and MCP integration.
 
-*In development · Source not public yet · Python · APIs · pandas · MCP*
+[Try it in the browser](https://uveictor.github.io/datos-publicos/) · [Source code](https://github.com/uveictor/datos-publicos)
+
+*Python · APIs · pandas · MCP*
 
 ### Applied data science & technical foundations
 
